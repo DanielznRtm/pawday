@@ -56,6 +56,10 @@ Se um destes comandos ainda não existir no `package.json`, crie-o com este nome
 ## Modelo
 
 - O treino acontece no notebook do Kaggle. O site só lê `ml/model.json`.
+- Os códigos numéricos do dataset são categorias, nunca escala: em vacina, vermífugo e castração, 1 é sim, 2 é não e 3 é "não sei"; em porte, pelo e saúde, 0 é "não informado". `Age` está em meses.
+- `RescuerID` serve só para separar treino e teste. `PhotoAmt` e `VideoAmt` ficam fora, porque podem ter mudado durante a espera.
+- Cada cadastro é de um pet. No treino, use só anúncios com `Quantity` igual a 1.
+- `AdoptionSpeed` maior significa adoção mais lenta. No código e na tela, use "faixa de espera" (`waitRange`).
 - `predictWait()` é a mesma função no navegador e no servidor. O servidor sempre recalcula: nunca confie na previsão ou na meta enviada pelo navegador.
 - `ml/model.json` e `ml/parity.json` mudam juntos, no mesmo PR. O teste de paridade aceita diferença máxima de 0,000001 entre o notebook e o site.
 - O produto em execução não chama LLM nem API paga.
