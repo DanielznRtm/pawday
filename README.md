@@ -37,7 +37,7 @@ flowchart LR
 ### What the model does
 
 - **Data:** [PetFinder.my Adoption Prediction](https://www.kaggle.com/competitions/petfinder-adoption-prediction), 14,993 labeled pet profiles.
-- **Target:** how long a listing took to end in adoption, in five ranges.
+- **Target:** how long the pet waited after being listed, in five ranges; the last one groups pets still not adopted after 100 days.
 - **Validation:** listings from the same rescuer never appear in both training and test data. Every model is compared with simple baselines.
 - **In the product:** the estimate sets each pet's goal and decides where "needs it most" donations go.
 - **Running cost:** the trained model is a small file that runs in the visitor's browser, with no paid AI service.
@@ -115,7 +115,7 @@ flowchart LR
 ### O que o modelo faz
 
 - **Dados:** [PetFinder.my Adoption Prediction](https://www.kaggle.com/competitions/petfinder-adoption-prediction), 14.993 perfis de pets com resposta conhecida.
-- **Alvo:** quanto tempo o anúncio levou até a adoção, em cinco faixas.
+- **Alvo:** quanto tempo o pet esperou depois do anúncio, em cinco faixas; a última reúne os pets ainda sem adoção após 100 dias.
 - **Validação:** anúncios da mesma pessoa nunca aparecem no treino e no teste ao mesmo tempo. Todo modelo é comparado com regras simples.
 - **No produto:** a estimativa define a meta de cada pet e decide para onde vão as doações "para quem mais precisa".
 - **Custo:** o modelo treinado é um arquivo pequeno que roda no navegador do visitante, sem serviço de IA pago.
