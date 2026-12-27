@@ -13,7 +13,8 @@
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "prepare": "husky"
+    "prepare": "husky",
+    "rules": "node scripts/check-rules.mjs"
   },
   "dependencies": {
     "next": "^16.5.3",

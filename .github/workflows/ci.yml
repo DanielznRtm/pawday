@@ -24,6 +24,8 @@ jobs:
             command: npm run format:check
           - name: Vitest
             command: npm test
+          - name: Rules
+            command: npm run rules
     env:
       HUSKY: 0
       NEXT_TELEMETRY_DISABLED: 1
