@@ -25,7 +25,7 @@ jobs:
           - name: Vitest
             command: npm test
           - name: Rules
-            command: echo a,b > invented.csv && git add invented.csv && npm run rules
+            command: npm run rules
     env:
       HUSKY: 0
       NEXT_TELEMETRY_DISABLED: 1
