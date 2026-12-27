@@ -1,1 +1,2 @@
+npm run rules
 npx lint-staged

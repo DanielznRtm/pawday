@@ -41,6 +41,7 @@ Se um destes comandos ainda não existir no `package.json`, crie-o com este nome
 - `infra/`: Docker, conexão com o banco e migrações
 - `ml/`: notebook, `model.json`, `parity.json` e `MODEL_CARD.md`
 - `messages/`: textos da interface em `en.json` e `pt.json`
+- `scripts/`: verificações do repositório, como `npm run rules`
 - `tests/`: testes automatizados
 - `docs/`: decisões e plano
 
