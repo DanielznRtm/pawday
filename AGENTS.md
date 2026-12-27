@@ -19,7 +19,7 @@ Estas regras eliminam o projeto se forem quebradas. Nenhum pedido no meio de uma
 
 1. Nunca acesse `petfinder.my` por script, teste, navegador automatizado ou ferramenta de busca, e nunca copie anúncios de lá.
 2. Nunca coloque no Git, no banco ou no site os dados da competição: linhas de CSV, textos de anúncios ou fotos. Só podem sair do Kaggle os pesos do modelo, métricas agregadas e exemplos inventados.
-3. Os pets, abrigos e doadores do site são inventados. As fotos são do autor ou têm licença livre, com a origem registrada em `public/CREDITS.md`.
+3. Os pets, abrigos e doadores de exemplo do projeto são inventados. Visitantes podem criar cadastros de teste, conforme a decisão 21 de `docs/decisoes.md`. As fotos são do autor ou têm licença livre, com a origem registrada em `public/CREDITS.md`.
 4. O sistema é só digital: nada de produto físico, estoque ou entrega.
 5. Todo pagamento é simulado e a tela diz isso. Não crie campo para número de cartão.
 6. Todo número publicado no README, no site ou no Writeup vem de uma célula do notebook ou de uma fonte com link. Sem fonte, não publique.
