@@ -18,11 +18,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: Lint
+          - name: ESLint
             command: npm run lint
-          - name: Format
+          - name: Prettier
             command: npm run format:check
-          - name: Tests
+          - name: Vitest
             command: npm test
     env:
       HUSKY: 0
