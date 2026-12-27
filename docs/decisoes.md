@@ -137,6 +137,12 @@ A última liberação cobre só os dias que restam. Exemplo: 40 dias são 5 sema
 
 **Motivo:** arredondar para cima aumentaria a meta sem necessidade.
 
+## 21. O que os visitantes criam
+
+O que qualquer visitante criar no site (cadastro de pet ou página de teste) só abre para quem tem o link, não aparece em nenhuma lista e é apagado depois de 7 dias. O formulário pede um nome inventado, com até 30 caracteres e sem links. As listas públicas mostram só os exemplos do projeto.
+
+**Motivo:** evitar ofensas e dados pessoais em uma demonstração aberta.
+
 ## Em teste, ainda não decidido
 
 Esta seção guarda hipóteses. Nada daqui vira código antes de virar decisão.
