@@ -6,7 +6,6 @@ export default function HomePage() {
       <h1>{messages.title}</h1>
       <p>{messages.tagline}</p>
       <p>{messages.description}</p>
-      <p>{messages.simulated}</p>
     </main>
   );
 }
